@@ -1,0 +1,45 @@
+.department-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 250px;
+}
+
+.department-filter label {
+  white-space: nowrap;
+  color: #333;
+  font-weight: 500;
+}
+
+.department-select {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.department-select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .department-filter {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .department-filter label {
+    display: none;
+  }
+
+  .department-select {
+    width: 100%;
+  }
+}

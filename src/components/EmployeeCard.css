@@ -1,0 +1,60 @@
+.employee-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  transition: box-shadow 0.3s ease;
+}
+
+.employee-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.employee-card-content {
+  flex: 1;
+}
+
+.employee-name {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.employee-email,
+.employee-department,
+.employee-id {
+  margin: 8px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.employee-email strong,
+.employee-department strong,
+.employee-id strong {
+  color: #333;
+}
+
+.employee-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .employee-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .employee-card-actions {
+    width: 100%;
+  }
+
+  .employee-card-actions button {
+    flex: 1;
+  }
+}

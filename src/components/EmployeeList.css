@@ -1,0 +1,26 @@
+.employee-list {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.employee-list.loading,
+.employee-list.error,
+.employee-list.empty {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.employee-list.loading {
+  color: #007bff;
+}
+
+.employee-list.error {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 15px;
+}
